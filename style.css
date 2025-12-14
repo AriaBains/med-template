@@ -1,6 +1,7 @@
-.font_big {
-    font-size: 2rem;
-}
+
+/* =====================================
+                 Header
+   ===================================== */
 
 .main_page_header {
     background: linear-gradient(rgba(14, 27, 30, 0.7), rgba(14, 27, 30, 0.7)), url(img/showcase-1.webp) center/cover no-repeat;
@@ -8,6 +9,12 @@
     padding-bottom: 100px;
 }
 
+/* Transition when NavBar Show/Hide */
+#navbar {
+    transition: top 0.3s ease;
+}
+
+/* --- Home page header --- */
 .hero_content {
     max-width: 610px;
 }
@@ -16,15 +23,16 @@
     background-color: rgba(14, 27, 30, 0.7);
 }
 
-.dept_icons {
-    width: 60px !important;
-    height: 60px;
-    box-shadow: 0 10px 20px rgba(var(--bs-primary-rgb), 0.5);
-    top: -30px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+
+/* =====================================
+                 Main
+   ===================================== */
+
+/* ---- Utility Classes ---- */
+.heading_primary {
+    color: var(--primary-heading) !important;
 }
+
 .icon {
     width: fit-content;
     min-width: 40px;
@@ -34,6 +42,18 @@
     justify-content: center;
 }
 
+
+.dept_icons {   /* Used in Home Page inside "featured_dept_section" */
+    width: 60px !important;
+    height: 60px;
+    box-shadow: 0 10px 20px rgba(var(--bs-primary-rgb), 0.5);
+    top: -30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Slightly Move up when hovered */
 .move_on_hover {
     box-shadow: 2px 5px 10px rgb(0 0 0 / 0.1);
     transition-property: transform, box-shadow;
@@ -43,6 +63,26 @@
 .move_on_hover:hover {
     box-shadow: 4px 15px 20px rgb(0 0 0 / 0.15) !important;
     transform: translateY(-5px);
+}
+
+/* img_overlay is used in doctors.html */
+/* img_overlay is used to show links over the image when hovered */
+/* Structure -
+
+    <div>
+        <img>
+        <.img_overlay>
+    </div> */
+.move_on_hover .img_overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateY(20px);
+    opacity: 0;
+    transition-property: transform, opacity;
+    transition: 0.3s ease;
 }
 .move_on_hover .img_overlay > a {
     aspect-ratio: 1;
@@ -56,27 +96,20 @@
     background-color: var(--primary) !important;
     color: white !important;
 }
-.move_on_hover .img_overlay {
-    width: 100%;
-    height: 100%;
-    position: absolute;
-    top: 0;
-    left: 0;
-    transform: translateY(20px);
-    opacity: 0;
-    transition-property: transform, opacity;
-    transition: 0.3s ease;
-}
 .move_on_hover .img_container:hover .img_overlay {
     transform: translateY(0);
     opacity: 1;
 }
+
+
 .move_on_hover img {
     transition: transform 0.3s ease;
 }
-.move_on_hover:hover img:not(.icon img) {
+.move_on_hover:hover img:not(.icon img) {   /* Stops the images from zooming out that are inside an .icon */
     transform: scale(1.05) translate(0, -5px);
 }
+
+/* .quick_action_icons are used in the HOME PAGE inside quick_actions_section */
 .move_on_hover .quick_action_icons {
     transition: background-color 0.3s ease;
 }
@@ -92,10 +125,7 @@
     transition: color 0.3s ease;
 }
 
-#navbar {
-    transition: top 0.3s ease;
-}
-
+/* .quick_action_options are in HOME PAGE inside .quick_actions_section */
 .quick_action_options {
     width: 150px;
     height: 90px;
@@ -112,28 +142,18 @@
     color: var(--primary);
 }
 
-footer {
-    background-color: rgba(var(--bs-primary-rgb), 0.1);
-}
-.copyright {
-    background: rgba(var(--bs-primary-rgb), 0.1);
-}
-footer a {
-    color: gray;
-    transition: color 0.3s ease;
-}
-footer a:hover {
-    color: var(--primary);
-}
-
-.heading_primary {
-    color: var(--primary-heading) !important;
-}
-
+/* .featured_tag is used in departments.html */
 .featured_tag {
     background: linear-gradient(to bottom right, hsl(35, 100%, 65%), hsl(20, 100%, 55%));
 }
 
+
+/* .service_category_* classes are used inside services.html */
+/* 1. .service_category
+   2. .service_category_card
+   3. .service_category_btn
+   4. .service_category_icon
+*/
 .service_category {
     display: none;
 }
@@ -201,6 +221,7 @@ footer a:hover {
     z-index: 2;
     transition: color 0.3s ease;
 }
+
 .service_category_card:hover .service_category_icon::before {
     scale: 1;
 }
@@ -208,6 +229,25 @@ footer a:hover {
     color: white !important;
 }
 
+/* gives primary color to the heading when opening an accordion */
 button.accordion-button:not(.collapsed) {
+    color: var(--primary);
+}
+
+/* =====================================
+                 Footer
+   ===================================== */
+
+footer {
+    background-color: rgba(var(--bs-primary-rgb), 0.1);
+}
+.copyright {
+    background: rgba(var(--bs-primary-rgb), 0.1);
+}
+footer a {
+    color: gray;
+    transition: color 0.3s ease;
+}
+footer a:hover {
     color: var(--primary);
 }
