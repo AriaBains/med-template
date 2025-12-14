@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item active" href="#">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Frequently Asked Questions</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="row row-cols-lg-2 row-cols-1 row-gap-4">
+                    <div class="col">
+                        <div class="bg-primary rounded-4 text-light p-4">
+                            <div class=" border border-4 border-light rounded-circle fw-medium fs-2 icon px-3 mb-4">
+                                ?
+                            </div>
+
+                            <h2>Still Have Questions?</h2>
+                            <p class="mt-4 mb-5">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula. Vestibulum ac diam sit amet quam vehicula elementum.</p>
+
+                            <div class="bg-light bg-opacity-10 shadow-none py-3 px-4 rounded-3 fw-medium move_on_hover mb-3">
+                                <a href="#" class="text-light text-decoration-none"><i class="fa-regular fa-envelope fs-5 me-2"></i>Email Support</a>
+                            </div>
+                            <div class="bg-light bg-opacity-10 shadow-none py-3 px-4 rounded-3 fw-medium move_on_hover mb-3">
+                                <a href="#" class="text-light text-decoration-none"><i class="fa-regular fa-comment-dots fs-5 me-2"></i>Live Chat</a>
+                            </div>
+                            <div class="bg-light bg-opacity-10 shadow-none py-3 px-4 rounded-3 fw-medium move_on_hover mb-3">
+                                <a href="#" class="text-light text-decoration-none"><i class="fa-solid fa-phone fs-5 me-2"></i>Call Us</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="accordion" id="faq-questions">
+                            <!-- Question 1 -->
+                            <div class="accordion-item border-0 move_on_hover my-3 rounded-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-white shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        Vivamus suscipit tortor eget felis porttitor volutpat?
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#faq-questions">
+                                    <div class="accordion-body">
+                                        Nulla quis lorem ut libero malesuada feugiat. Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui. Curabitur aliquet quam id dui posuere blandit. Nulla porttitor accumsan tincidunt.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Question 2 -->
+                            <div class="accordion-item border-0 move_on_hover my-3 rounded-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-white shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                        Curabitur aliquet quam id dui posuere blandit?
+                                    </button>
+                                </h2>
+                                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faq-questions">
+                                    <div class="accordion-body">
+                                        Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula. Proin eget tortor risus. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Question 3 -->
+                            <div class="accordion-item border-0 move_on_hover my-3 rounded-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-white shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                        Sed porttitor lectus nibh ullamcorper sit amet?
+                                    </button>
+                                </h2>
+                                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faq-questions">
+                                    <div class="accordion-body">
+                                        Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Donec sollicitudin molestie malesuada. Vestibulum ac diam sit amet quam vehicula elementum.
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Question 4 -->
+                            <div class="accordion-item border-0 move_on_hover my-3 rounded-3">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button bg-white shadow-none collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                        Nulla quis lorem ut libero malesuada feugiat?
+                                    </button>
+                                </h2>
+                                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faq-questions">
+                                    <div class="accordion-body">
+                                        Donec sollicitudin molestie malesuada. Quisque velit nisi, pretium ut lacinia in, elementum id enim. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

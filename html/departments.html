@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="#" class="nav-link active" aria-current="page">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h1 class="heading_primary mb-4">Departments</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="row row-cols-lg-3 row-cols-md-2 row-cols-1 row-gap-5">
+                    <div class="col order-lg-0 order-2">
+                        <!-- Cardiology -->
+                        <div class="container rounded-5 p-4 border border-1 border-light-subtle mb-5 move_on_hover">
+                            <div class="bg-primary rounded-circle p-3 mx-auto icon mb-3">
+                                <i class="fa-solid fa-heart-pulse text-light font_big"></i>
+                            </div>
+
+                            <div class="text-center mb-4">
+                                <h4 class="heading_primary mb-1">Cardiology</h4>
+                                <p class="text-uppercase text-dark-emphasis fw-medium small">Heart & Vascular Care</p>
+                            </div>
+                            
+                            <div class="card border-0 w-100 rounded-4 overflow-hidden hstack" style="height: 150px;">
+                                <img src="../img/cardiology-2.webp" alt="" class="card-img img-fluid object-fit-cover">
+                                <div class="card-img-overlay small text-end">
+                                    <div class="text-bg-light d-inline-block text-center rounded-2 p-2">
+                                        <p class="fw-bold m-0 heading_primary">500+</p>
+                                        <p class="text-uppercase small fw-medium text-light-emphasis m-0">procedures</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-light-emphasis small my-3">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna</p>
+                            <ul class="list-unstyled small text-dark-emphasis mb-4">
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Advanced Cardiac Surgery</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Interventional Cardiology</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Heart Rhythm Management</li>
+                            </ul>
+
+                            <a href="#" class="btn btn-outline-primary rounded-pill fw-medium border-2 d-block">Learn More</a>
+                        </div>
+                        <!-- Dermatology -->
+                        <div class="container rounded-5 p-4 border border-1 border-light-subtle move_on_hover">
+                            <div class="bg-primary rounded-circle p-3 mx-auto icon mb-3">
+                                <i class="fa-solid fa-shield-virus text-light font_big"></i>
+                            </div>
+
+                            <div class="text-center mb-4">
+                                <h4 class="heading_primary mb-1">Dermatology</h4>
+                                <p class="text-uppercase text-dark-emphasis fw-medium small">Skin Health Experts</p>
+                            </div>
+
+                            <div class="card border-0 w-100 rounded-4 overflow-hidden hstack" style="height: 150px;">
+                                <img src="../img/dermatology-3.webp" alt="" class="card-img img-fluid object-fit-cover">
+                                <div class="card-img-overlay small text-end">
+                                    <div class="text-bg-light d-inline-block text-center rounded-2 p-2">
+                                        <p class="fw-bold m-0 heading_primary">1200+</p>
+                                        <p class="text-uppercase small fw-medium text-light-emphasis m-0">Treatments</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-light-emphasis small my-3">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna</p>
+                            <ul class="list-unstyled small text-dark-emphasis mb-4">
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Cosmetic Dermatology</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Skin Cancer Treatment</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Laser Therapy</li>
+                            </ul>
+
+                            <a href="#" class="btn btn-outline-primary rounded-pill fw-medium border-2 d-block">Learn More</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-8 col mx-auto order-lg-1 order-1">
+                        <!-- Neurology -->
+                        <div class="container rounded-5 p-4 border border-1 border-primary-subtle text-center">
+                            <div class="d-inline-block p-1 px-3 rounded-pill mb-3 featured_tag text-light small">
+                                <span class="text-uppercase small fw-bold"><i class="fa-solid fa-star"></i> Featured</span>
+                            </div>
+
+                            <div class="bg-primary rounded-circle p-3 mx-auto icon mb-3">
+                                <i class="fa-solid fa-brain text-light font_big"></i>
+                            </div>
+
+                            <div class="text-center mb-4">
+                                <h2 class="heading_primary mb-1">Neurology</h2>
+                                <p class="text-uppercase text-primary fw-bold small">Brain & Nervous System</p>
+                            </div>
+
+                            <div class="card border-0 w-100 rounded-4 overflow-hidden hstack" style="height: 200px;">
+                                <img src="../img/neurology-4.webp" alt="" class="card-img img-fluid object-fit-cover">
+
+                                <div class="card-img-overlay small text-start d-flex flex-column justify-content-end align-items-start">
+                                    <div class="text-bg-primary d-inline-block text-center rounded-pill p-2 small mb-2">
+                                        <p class="fw-bold m-0"><i class="fa-solid fa-award small font_big"></i> Award Winning Team</p>
+                                    </div>
+                                    <div class="text-bg-primary d-inline-block text-center rounded-pill p-2 small">
+                                        <p class="fw-bold m-0"><i class="fa-regular fa-clock small font_big"></i> 24/7 Stroke Center</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-light-emphasis small my-3">Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum sed ut perspiciatis.</p>
+                            <div class="hstack small gap-2 my-4">
+                                <div class="vstack align-items-end gap-2">
+                                    <span class="border border-primary bg-primary bg-opacity-10 text-primary fw-medium p-1 px-3 rounded-pill small">Brain Imaging</span>
+                                    <span class="border border-primary bg-primary bg-opacity-10 text-primary fw-medium p-1 px-3 rounded-pill small text-nowrap">Stroke Treatment</span>
+                                </div>
+                                <div class="vstack align-items-start gap-2">
+                                    <span class="border border-primary bg-primary bg-opacity-10 text-primary fw-medium p-1 px-3 rounded-pill small text-nowrap">Epilepsy Care</span>
+                                    <span class="border border-primary bg-primary bg-opacity-10 text-primary fw-medium p-1 px-3 rounded-pill small text-nowrap">Memory Disorders</span>
+                                </div>
+                            </div>
+                            <a href="#" class="btn btn-primary rounded-pill fw-medium border-2 px-4">Explore Departments<i class="fa-regular fa-circle-right ms-2"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col order-lg-2 order-3">
+                        <!-- Orthology -->
+                        <div class="container rounded-5 p-4 border border-1 border-light-subtle mb-5 move_on_hover">
+                            <div class="bg-primary rounded-circle p-3 mx-auto icon mb-3">
+                                <i class="fa-solid fa-bone text-light font_big"></i>
+                            </div>
+
+                            <div class="text-center mb-4">
+                                <h4 class="heading_primary mb-1">Orthopedics</h4>
+                                <p class="text-uppercase text-dark-emphasis fw-medium small">Bone & Joint Care</p>
+                            </div>
+                            
+                            <div class="card border-0 w-100 rounded-4 overflow-hidden hstack" style="height: 150px;">
+                                <img src="../img/orthopedics-4.webp" alt="" class="card-img img-fluid object-fit-cover">
+                                <div class="card-img-overlay small text-end">
+                                    <div class="text-bg-light d-inline-block text-center rounded-2 p-2">
+                                        <p class="fw-bold m-0 heading_primary">800+</p>
+                                        <p class="text-uppercase small fw-medium text-light-emphasis m-0">Surgries</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-light-emphasis small my-3">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat.</p>
+                            <ul class="list-unstyled small text-dark-emphasis mb-4">
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Joint Replacement</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Sports Medicine</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Spine Surgery</li>
+                            </ul>
+
+                            <a href="#" class="btn btn-outline-primary rounded-pill fw-medium border-2 d-block">Learn More</a>
+                        </div>
+                        <!-- Pediatrics -->
+                        <div class="container rounded-5 p-4 border border-1 border-light-subtle move_on_hover">
+                            <div class="bg-primary rounded-circle p-3 mx-auto icon mb-3">
+                                <i class="fa-solid fa-smile text-light font_big"></i>
+                            </div>
+
+                            <div class="text-center mb-4">
+                                <h4 class="heading_primary mb-1">Pediatrics</h4>
+                                <p class="text-uppercase text-dark-emphasis fw-medium small">Children's Health</p>
+                            </div>
+
+                            <div class="card border-0 w-100 rounded-4 overflow-hidden hstack" style="height: 150px;">
+                                <img src="../img/pediatrics-2.webp" alt="" class="card-img img-fluid object-fit-cover">
+                                <div class="card-img-overlay small text-end">
+                                    <div class="text-bg-light d-inline-block text-center rounded-2 p-2">
+                                        <p class="fw-bold m-0 heading_primary">200+</p>
+                                        <p class="text-uppercase small fw-medium text-light-emphasis m-0">Young Patients</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="text-light-emphasis small my-3">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam eaque.</p>
+                            <ul class="list-unstyled small text-dark-emphasis mb-4">
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Newborn Care</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Child Development</li>
+                                <li><i class="fa-solid fa-check text-primary me-2 small"></i>Vaccination Programs</li>
+                            </ul>
+
+                            <a href="#" class="btn btn-outline-primary rounded-pill fw-medium border-2 d-block">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

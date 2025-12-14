@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item active" href="#" aria-current="page">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Service Details</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="d-flex align-items-start gap-4 flex-wrap justify-content-center">
+                    <div class="card border-0 rounded-4 overflow-hidden col-lg-5 col-10">
+                        <img src="../img/cardiology-3.webp">
+                        <div class="card-img-overlay">
+                            <span class="text-bg-primary py-2 px-4 rounded-pill">Specialized Care</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-10">
+                        <h1 class="heading_primary mb-4">Comprehensive Cardiology Services</h1>
+                        <p class="text-primary fs-4 fw-medium">Advanced heart care with cutting-edge technology and compassionate expertise</p>
+                        <p class="text-light-emphasis">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <p class="text-light-emphasis">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                        <p class="fs-4 heading_primary">Our Services Include:</p>
+                        <ul class="list-unstyled pb-3">
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Comprehensive cardiac examinations</li>
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Advanced diagnostic imaging</li>
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Preventive heart screening programs</li>
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Cardiac rehabilitation therapy</li>
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Emergency cardiac intervention</li>
+                            <li class="mb-2"><i class="fa-regular fa-circle-check text-primary me-2"></i>Post-operative care and monitoring</li>
+                        </ul>
+                        <div>
+                            <a href="#" class="btn btn-primary py-2 px-4 rounded-pill fw-medium me-2 mb-2">Schedule Consultation</a>
+                            <a href="#" class="btn btn-outline-primary border-2 py-2 px-4 rounded-pill fw-medium me-2 mb-2">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row row-cols-md-3 row-cols-sm-2 row-cols-1 row-gap-4 justify-content-center my-5">
+                    <!-- Card 1 -->
+                    <div class="col">
+                        <div class="card text-center move_on_hover py-3 border-0 rounded-4 h-100">
+                            <div class="card-body">
+                                <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-3 mx-auto mb-3 icon">
+                                    <i class="fa-solid fa-heart-pulse"></i>
+                                </div>
+                                <h4 class="card-title heading_primary">Diagnostic Testing</h4>
+                                <p class="text-light-emphasis">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.</p>
+                            </div>
+                            <div class="card-footer border-0 bg-white">
+                                <a href="#" class="text-decoration-none">Book Now <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col">
+                        <div class="card text-center move_on_hover py-3 border-0 rounded-4 h-100">
+                            <div class="card-body">
+                                <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-3 mx-auto mb-3 icon">
+                                    <i class="fa-regular fa-hospital"></i>
+                                </div>
+                                <h4 class="card-title heading_primary">Surgical Procedures</h4>
+                                <p class="text-light-emphasis">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque.</p>
+                            </div>
+                            <div class="card-footer border-0 bg-white">
+                                <a href="#" class="text-decoration-none">Schedule Surgery <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col">
+                        <div class="card text-center move_on_hover py-3 border-0 rounded-4 h-100">
+                            <div class="card-body">
+                                <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-3 mx-auto mb-3 icon">
+                                    <i class="fa-solid fa-user-shield"></i>
+                                </div>
+                                <h4 class="card-title heading_primary">Preventive Care</h4>
+                                <p class="text-light-emphasis">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                            </div>
+                            <div class="card-footer border-0 bg-white">
+                                <a href="#" class="text-decoration-none">Get Screened <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row row-gap-4 justify-content-center">
+                    <div class="col-lg-8 col-10">
+                        <div class="bg-primary bg-opacity-10 rounded-4 p-md-5 py-4 p-3">
+                            <h2 class="fw-normal heading_primary">Ready to Schedule Your Appointment?</h2>
+                            <p class="text-light-emphasis">Our cardiology specialists are available for consultations Monday through Friday. Same-day appointments available for urgent cases.</p>
+                            <div class="hstack mb-3 mt-4">
+                                <div class="text-bg-primary bg-opacity-100 fs-4 p-2 rounded-circle me-3 icon">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-0 heading_primary">Office Hours</p>
+                                    <p class="m-0 text-light-emphasis">Mon-Fri: 8:00 AM - 6:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="hstack mb-3">
+                                <div class="text-bg-primary bg-opacity-100 fs-4 p-2 rounded-circle me-3 icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-0 heading_primary">Emergency Line</p>
+                                    <p class="m-0 text-light-emphasis">+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="hstack">
+                                <div class="text-bg-primary bg-opacity-100 fs-4 p-2 rounded-circle me-3 icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="fw-bold mb-0 heading_primary">Location</p>
+                                    <p class="m-0 text-light-emphasis">123 Medical Center Dr, Boston, MA 02101</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-10 text-center">
+                        <div class="shadow rounded-4 py-5">
+                            <h3 class="fw-normal heading_primary">Book Your Visit</h3>
+                            <p class="text-light-emphasis">Quick and easy online scheduling</p>
+                            <a href="#" class="btn btn-primary py-2 px-5 fw-medium rounded-pill my-3">Book Appointment</a>
+                            <p class="text-light-emphasis m-0 small">Or call us at</p>
+                            <p class="text-primary">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

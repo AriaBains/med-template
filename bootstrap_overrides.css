@@ -1,0 +1,22 @@
+:root {
+    --bs-primary-rgb: 4, 158, 187;
+    --bs-link-color-rgb: 4, 158, 187;
+    --bs-link-hover-color-rgb: 4, 113, 134;
+    --bs-primary-border-subtle: #049cbb62;
+
+    --primary: #049ebb;
+    --primary-hover: #0491ad;
+    --primary-heading: #18444C;
+}
+.btn-primary {
+    --bs-btn-bg: var(--primary);
+    --bs-btn-border-color: var(--primary);
+    --bs-btn-hover-bg: var(--primary-hover);
+    --bs-btn-hover-border-color: var(--primary-hover);
+}
+.btn-outline-primary {
+    --bs-btn-color:  var(--primary);
+    --bs-btn-border-color: var(--primary);
+    --bs-btn-hover-bg: var(--primary);
+    --bs-btn-hover-border-color: var(--primary);
+}

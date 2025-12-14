@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item active" href="#" aria-current="page">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Appointment</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="row row-cols-lg-2 row-cols-1 row-gap-5">
+                    <div class="col">
+                        <h2 class="fw-bold mb-3 heading_primary">Quick & Easy Online Booking</h2>
+                        <p>Book your appointment in just a few simple steps. Our healthcare professionals are ready to provide you with the best medical care tailored to your needs.</p>
+
+                        <div class="hstack gap-3 mt-4 mb-3">
+                            <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-4 icon">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <div>
+                                <p class="fw-medium heading_primary mb-2 fs-5">Flexible Scheduling</p>
+                                <p class="text-light-emphasis m-0">Choose from available time slots that fit your busy schedule</p>
+                            </div>
+                        </div>
+                        <div class="hstack gap-3 mb-3">
+                            <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-4 icon">
+                                <i class="fa-solid fa-stopwatch"></i>
+                            </div>
+                            <div>
+                                <p class="fw-medium heading_primary mb-2 fs-5">Quick Response</p>
+                                <p class="text-light-emphasis m-0">Get confirmation within 15 minutes of submitting your request</p>
+                            </div>
+                        </div>
+                        <div class="hstack gap-3 mb-3">
+                            <div class="text-primary bg-primary bg-opacity-10 rounded-circle p-3 fs-4 icon">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <div>
+                                <p class="fw-medium heading_primary mb-2 fs-5">Expert Medical Care</p>
+                                <p class="text-light-emphasis m-0">Board-certified doctors and specialists at your service</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-primary bg-opacity-10 p-3 px-4 rounded-3 border-start border-4 border-primary">
+                            <p class="fw-medium heading_primary mb-1"><i class="fa-solid fa-phone text-primary me-2"></i>Emergency Hotline</p>
+                            <p class="m-0">Call <span class="text-primary fw-medium">+1 (555) 911-4567</span> for urgent medical assistance</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <form action="" class="shadow p-4 rounded-4">
+                            <div class="row">
+                                <div class="col-6">
+                                    <input type="text" name="name" class="form-control py-3 px-md-4 mb-3" placeholder="Your Full Name" required>
+                                    <input type="tel" name="phone" class="form-control py-3 px-md-4 mb-3" placeholder="Your Phone Number" required>
+                                    <input type="date" name="date" class="form-control py-3 px-md-4 mb-3" required>
+                                </div>
+                                <div class="col-6">
+                                    <input type="email" name="email" class="form-control py-3 px-md-4 mb-3" placeholder="Your Email" required>
+                                    <select name="department" class="form-select py-3 px-md-4 mb-3" required>
+                                        <option selected disabled hidden>Select Department</option>
+                                        <option value="cardio">Cardiology</option>
+                                        <option value="neuro">Neurology</option>
+                                        <option value="ortho">Orthopedics</option>
+                                        <option value="peds">Pediatrics</option>
+                                        <option value="derma">Dermatology</option>
+                                        <option value="general">General Medicine</option>
+                                    </select>
+                                    <select name="department" class="form-select py-3 px-md-4 mb-3" required>
+                                        <option selected hidden>Select Doctor</option>
+                                        <option value="sarah-johnson">Dr. Sarah Johnson</option>
+                                        <option value="michael-matinez">Dr. Michael Martinez</option>
+                                        <option value="lisa-chen">Dr. Lisa Chen</option>
+                                        <option value="raj-patel">Dr. Raj Patel</option>
+                                        <option value="emilly-williams">Dr. Emily Williams</option>
+                                        <option value="david-thompson">Dr. David Thompson</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <textarea name="reason" class="form-control py-3 px-4 mb-3" placeholder="Please describe your Symptoms or reason for visit (optional)" style="min-height: 140px;"></textarea>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary fw-medium w-100 py-3 fs-5"><i class="fa-regular fa-calendar-plus"></i> Book Appointment</button>
+                        </form>
+                       
+                    </div>
+                </div>
+
+                <div class="row row-cols-md-4 row-cols-2 row-gap-4 text-center my-5">
+                    <div class="col">
+                        <div class="text-primary border border-2 border-primary rounded-circle mx-auto fw-medium icon">
+                            1
+                        </div>
+                        <i class="fa-solid fa-user text-primary mx-auto fs-1 my-4"></i>
+                        <h4 class="heading_primary">Fill Details</h4>
+                        <p class="text-light-emphasis">Provide your personal information and select your preferred department</p>
+                    </div>
+                    <div class="col">
+                        <div class="text-primary border border-2 border-primary rounded-circle mx-auto fw-medium icon">
+                            2
+                        </div>
+                        <i class="fa-solid fa-calendar text-primary mx-auto fs-1 my-4"></i>
+                        <h4 class="heading_primary">Choose Date</h4>
+                        <p class="text-light-emphasis">Select your preferred date and time slot from available options</p>
+                    </div>
+                    <div class="col">
+                        <div class="text-primary border border-2 border-primary rounded-circle mx-auto fw-medium icon">
+                            3
+                        </div>
+                        <i class="fa-solid fa-circle-check text-primary mx-auto fs-1 my-4"></i>
+                        <h4 class="heading_primary">Confirmation</h4>
+                        <p class="text-light-emphasis">Receive instant confirmation and appointment details via email or SMS</p>
+                    </div>
+                    <div class="col">
+                        <div class="text-primary border border-2 border-primary rounded-circle mx-auto fw-medium icon">
+                            4
+                        </div>
+                        <i class="fa-solid fa-heart-pulse text-primary mx-auto fs-1 my-4"></i>
+                        <h4 class="heading_primary">Get Treatment</h4>
+                        <p class="text-light-emphasis">Visit our clinic at your scheduled time and receive quality healthcare</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

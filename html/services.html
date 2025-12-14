@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="#" class="nav-link active" aria-current="page">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Services</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="hstack justify-content-center flex-wrap gap-4 my-5">
+                    <button class="btn border-2 rounded-pill py-2 px-4 fw-bold service_category_btn active_btn" data-category="primary_care">Primary Care</button>
+                    <button class="btn border-2 rounded-pill py-2 px-4 fw-bold service_category_btn" data-category="speciality_care">Speciality Care</button>
+                    <button class="btn border-2 rounded-pill py-2 px-4 fw-bold service_category_btn" data-category="diagnostics">Diagnostics</button>
+                    <button class="btn border-2 rounded-pill py-2 px-4 fw-bold service_category_btn" data-category="emergency">Emergency</button>
+                </div>
+
+                
+                <div class="mb-5">
+                    <!-- Primary Care -->
+                    <div class="row row-cols-md-2 row-cols-1 row-gap-4 primary_care service_category active_category">
+                        <!-- Card 1 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-stethoscope fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">General Consultation</h4>
+                                    <p class="card-text text-light-emphasis">Cupiditate placeat facere. Delectus quisquam et consequatur laborum sunt consectetur.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Comprehensive Health Assessment</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Preventive Care Planning</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Health Monitoring</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-syringe fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Vaccination Services</h4>
+                                    <p class="card-text text-light-emphasis">Voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Adult Immunizations</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Travel Vaccines</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Flu Shots</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                         <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-baby fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Maternal Health</h4>
+                                    <p class="card-text text-light-emphasis">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Prenatal Care</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Delivery Support</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Postnatal Care</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                         <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-user-doctor fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Family Medicine</h4>
+                                    <p class="card-text text-light-emphasis">Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>All-Age Care</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Chronic Disease Management</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Wellness Programs</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Speciality Care -->
+                    <div class="row row-cols-md-2 row-cols-1 row-gap-4 speciality_care service_category">
+                        <!-- Card 1 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-heart-pulse fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Cardiology</h4>
+                                    <p class="card-text text-light-emphasis">Cupiditate placeat facere. Delectus quisquam et consequatur laborum sunt consectetur.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Heart Disease Treatment</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Cardiac Surgery</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Rehabilitation Programs</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-brain fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Neurology</h4>
+                                    <p class="card-text text-light-emphasis">Voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Neurological Assessment</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Stroke Treatment</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Memory Care</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                         <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-bone fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Orthopedics</h4>
+                                    <p class="card-text text-light-emphasis">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Joint Replacement</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Sports Medicine</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Pain Management</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                         <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-user-nurse fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Oncology</h4>
+                                    <p class="card-text text-light-emphasis">Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Cancer Treatment</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Chemotherapy</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Support Services</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Diagnostics -->
+                    <div class="row row-cols-md-2 row-cols-1 row-gap-4 diagnostics service_category">
+                        <!-- Card 1 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-vial fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Laboratory Testing</h4>
+                                    <p class="card-text text-light-emphasis">Cupiditate placeat facere. Delectus quisquam et consequatur laborum sunt consectetur.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Blood Analysis</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Pathology Services</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Quick Results</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="col">
+                            <div class="card rounded-4 move_on_hover p-3 shadow-none border-light-subtle service_category_card">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden service_category_icon">
+                                        <i class="fa-solid fa-x-ray fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">Diagnostic Imaging</h4>
+                                    <p class="card-text text-light-emphasis">Voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut.</p>
+                                    <ul class="list-unstyled small fw-medium">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>MRI Scans</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>CT Imaging</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Ultrasound</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white small">
+                                    <a href="#" class="text-decoration-none fw-medium">Learn more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Emergency -->
+                    <div class="row emergency service_category">
+                        <div class="col">
+                            <div class="card rounded-4 p-3 shadow-none border-primary border-2 text-center service_category_card move_on_hover">
+                                <div class="card-body">
+                                    <div class="p-4 bg-primary bg-opacity-10 rounded-4 icon mb-3 position-relative overflow-hidden mx-auto service_category_icon">
+                                        <i class="fa-solid fa-truck-medical fs-3 text-primary"></i>
+                                    </div>
+                                    <h4 class="card-title heading_primary">24/7 Emergency Care</h4>
+                                    <p class="card-text text-light-emphasis">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                                    <ul class="list-unstyled small fw-medium text-start">
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Blood Analysis</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Pathology Services</li>
+                                        <li class="mb-2"><i class="fa-solid fa-circle-check text-primary me-2"></i>Quick Results</li>
+                                    </ul>
+                                </div>
+                                <div class="card-footer border-0 bg-white">
+                                    <a href="#" class="btn btn-outline-primary rounded-pill text-decoration-none fw-medium p-3 px-4 fs-5 me-3 mb-3 border-2 shadow-none move_on_hover"><i class="fa-solid fa-location-dot me-2"></i> Get Directions</i></a>
+                                    <a href="#" class="btn btn-danger rounded-pill text-decoration-none fw-medium p-3 px-4 fs-5 me-3 mb-3 border-2 shadow-none move_on_hover"><i class="fa-solid fa-phone me-2"></i> Call Emergency</i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center border border-primary-subtle border-2 py-5 col-md-8 col-sm-10 col-12 rounded-5 shadow mx-auto">
+                    <i class="fa-solid fa-calendar-check display-4 fw-bold text-primary"></i>
+                    <h2 class="fw-bold my-3">Ready to Schedule Your Appointment?</h2>
+                    <p class="col-8 mx-auto my-3">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident.</p>
+                    <div class="mt-5">
+                        <a href="#" class="btn btn-primary border-2 rounded-pill p-2 px-4">Book Now</a>
+                        <a href="#" class="btn btn-outline-primary border-2 rounded-pill p-2 px-4">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+
+            
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

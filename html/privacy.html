@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<style>
+    li::marker {
+        color: var(--primary);
+    }
+</style>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item" href="terms.html">Terms</a></li>
+                                <li><a class="dropdown-item active" href="#" aria-current="page">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Privacy</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div class="col-sm-9 col-11 mx-auto">
+                    <div class="text-center mb-5">
+                        <span class="text-light-emphasis small">Effective Date: February 27, 2025</span>
+                        <h1 class="fw-normal heading_primary my-3">Privacy Policy</h1>
+                        <p>This Privacy Policy describes how we collect, use, process, and disclose your information, including personal information, in conjunction with your access to and use of our services.</p>
+                    </div>
+                    <!-- Policy 1 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">1. Introduction</h2>
+                        <p class="text-light-emphasis">When you use our services, you're trusting us with your information. We understand this is a big responsibility and work hard to protect your information and put you in control.</p>
+                        <p class="text-light-emphasis">This Privacy Policy is meant to help you understand what information we collect, why we collect it, and how you can update, manage, export, and delete your information.</p>
+                    </div>
+                    <!-- Policy 2 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">2. Information We Collect</h2>
+                        <p class="text-light-emphasis">We collect information to provide better services to our users. The types of information we collect include:</p>
+
+                        <p class="fs-4 heading_primary">2.1 Information You Provide</p>
+                        <p class="text-light-emphasis">When you create an account or use our services, you provide us with personal information that includes:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">Your name and contact information</li>
+                            <li class="mb-2">Account credentials</li>
+                            <li class="mb-2">Payment information when required</li>
+                            <li class="mb-2">Communication preferences</li>
+                        </ul>
+
+                        <p class="fs-4 heading_primary">2.2 Automatic Information</p>
+                        <p class="text-light-emphasis">We automatically collect and store certain information when you use our services:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">Device information and identifiers</li>
+                            <li class="mb-2">Log information and usage statistics</li>
+                            <li class="mb-2">Location information when enabled</li>
+                            <li class="mb-2">Browser type and settings</li>
+                        </ul>
+                    </div>
+                    <!-- Policy 3 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">3. How We Use Your Information</h2>
+                        <p class="text-light-emphasis">We use the information we collect to provide, maintain, and improve our services. Specifically, we use your information to:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">Provide and personalize our services</li>
+                            <li class="mb-2">Process transactions and send related information</li>
+                            <li class="mb-2">Send notifications and updates about our services</li>
+                            <li class="mb-2">Maintain security and verify identity</li>
+                            <li class="mb-2">Analyze and improve our services</li>
+                        </ul>
+                    </div>
+                    <!-- Policy 4 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">4. Information Sharing and Disclosure</h2>
+                        <p class="text-light-emphasis">We do not share personal information with companies, organizations, or individuals outside of our company except in the following cases:</p>
+                        
+                        <p class="fs-4 heading_primary">4.1 With Your Consent</p>
+                        <p class="text-light-emphasis">We will share personal information with companies, organizations, or individuals outside of our company when we have your consent to do so.</p>
+
+                        <p class="fs-4 heading_primary">4.2 For Legal Reasons</p>
+                        <p class="text-light-emphasis">We will share personal information if we have a good-faith belief that access, use, preservation, or disclosure of the information is reasonably necessary to:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">Meet any applicable law, regulation, legal process, or enforceable governmental request</li>
+                            <li class="mb-2">Enforce applicable Terms of Service</li>
+                            <li class="mb-2">Detect, prevent, or otherwise address fraud, security, or technical issues</li>
+                            <li class="mb-2">Protect against harm to the rights, property, or safety of our users</li>
+                        </ul>
+                    </div>
+                    <!-- Policy 5 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">5. Data Security</h2>
+                        <p class="text-light-emphasis">We work hard to protect our users from unauthorized access to or unauthorized alteration, disclosure, or destruction of information we hold. In particular:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">We encrypt our services using SSL</li>
+                            <li class="mb-2">We review our information collection, storage, and processing practices</li>
+                            <li class="mb-2">We restrict access to personal information to employees who need that information</li>
+                        </ul>
+                    </div>
+                    <!-- Policy 6 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">6. Your Rights and Choices</h2>
+                        <p class="text-light-emphasis">You have certain rights regarding your personal information, including:</p>
+                        <ul class="text-light-emphasis">
+                            <li class="mb-2">The right to access your personal information</li>
+                            <li class="mb-2">The right to correct inaccurate information</li>
+                            <li class="mb-2">The right to request deletion of your information</li>
+                            <li class="mb-2">The right to restrict or object to our processing of your information</li>
+                        </ul>
+                    </div>
+                    <!-- Policy 7 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">7. Changes to This Policy</h2>
+                        <p class="text-light-emphasis">We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the effective date at the top.</p>
+                        <p class="text-light-emphasis">Your continued use of our services after any changes to this Privacy Policy constitutes your acceptance of such changes.</p>
+                    </div>
+
+                    <div class="border-top pt-4">
+                        <h2 class="heading_primary">Contact Us</h2>
+                        <p>If you have any questions about this Privacy Policy or our practices, please contact us:</p>
+                        <div class="px-4 mt-5">
+                            <p><span class="fw-bold heading_primary">Email</span>: privacy@example.com</p>
+                            <p><span class="fw-bold heading_primary">Address</span>: 123 Privacy Street, Security City, 12345</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>

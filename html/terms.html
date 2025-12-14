@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+
+    <!-- These should after Bootstrap CSS link -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../bootstrap_overrides.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="../js/index.js"></script>
+</head>
+<style>
+    li::marker {
+        color: var(--primary);
+    }
+</style>
+<body>
+    <header class="text-light py-5">
+        <nav class="fixed-top navbar navbar-expand-lg pt-3" id="navbar">
+            <div class="container rounded-pill bg-light p-3 shadow" id="nav_container">
+                <!-- Logo -->
+                <a href="../index.html" class="navbar-brand fw-semibold"><i class="fa-regular fa-hospital"></i>Medicine</a>
+                <!-- Mobile View Buttons (expand below lg) -->
+                <div class="hstack gap-4">
+                    <a href="#" class="btn btn-primary d-lg-none d-block rounded-pill">Appointment</a>
+                    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <!-- Nav -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item mx-2 fw-medium"><a href="../index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="departments.html" class="nav-link">Departments</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item mx-2 fw-medium"><a href="doctors.html" class="nav-link">Doctors</a></li>
+                        <!-- Dropdown -->
+                        <li class="nav-item mx-2 fw-medium dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="true">More</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="department-details.html">Department Details</a></li>
+                                <li><a class="dropdown-item" href="services-details.html">Service Details</a></li>
+                                <li><a class="dropdown-item" href="appointments.html">Appoinments</a></li>
+                                <li><a class="dropdown-item" href="testimonials.html">Testimonials</a></li>
+                                <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
+                                <li><a class="dropdown-item active" href="#" aria-current="page">Terms</a></li>
+                                <li><a class="dropdown-item" href="privacy.html">Privacy</a></li>
+                                <li><a class="dropdown-item" href="404.html">404</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item mx-2 fw-medium"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Appointment Button (collapse below lg view) -->
+                <a href="#" class="btn btn-primary d-lg-block d-none rounded-pill px-4">Appointment</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="py-5">
+            <div class="container">
+                <div class="text-center mb-5 pb-5">
+                    <h1 class="heading_primary mb-4">Terms</h1>
+                    <p class="text-light-emphasis col-md-6 col-10 mx-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.</p>
+                </div>
+
+                <div>
+                    <div class="text-center mb-5">
+                        <span class="text-primary bg-primary bg-opacity-10 rounded-pill py-2 px-3 small">Last Updated: February 27, 2025</span>
+                        <h1 class="fw-normal heading_primary my-3">Terms of Service</h1>
+                        <p>Please read these terms of service carefully before using our services</p>
+                    </div>
+                    <!-- Term 1 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">1. Agreement to Terms</h2>
+                        <p class="text-light-emphasis">By accessing our website and services, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using or accessing our services.</p>
+                        <div class="hstack gap-3 bg-primary bg-opacity-10 rounded-3 py-3 px-4">
+                            <div class="text-primary border border-2 border-primary rounded-circle icon">
+                                <i class="fa-solid fa-info"></i>
+                            </div>
+                            <p class="m-0 text-light-emphasis">These terms apply to all users, visitors, and others who access or use our services.</p>
+                        </div>
+                    </div>
+                    <!-- Term 2 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">2. Intellectual Property Rights</h2>
+                        <p class="text-light-emphasis">Our service and its original content, features, and functionality are owned by us and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.</p>
+                        <ul class="text-light-emphasis">
+                            <li>All content is our exclusive property</li>
+                            <li>You may not copy or modify the content</li>
+                            <li>Our trademarks may not be used without permission</li>
+                            <li>Content is for personal, non-commercial use only</li>
+                        </ul>
+                    </div>
+                    <!-- Term 3 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">3. User Accounts</h2>
+                        <p class="text-light-emphasis">When you create an account with us, you must provide accurate, complete, and current information. Failure to do so constitutes a breach of the Terms, which may result in immediate termination of your account.</p>
+                        <div class="hstack gap-3 border-start border-4 border-primary rounded-4 py-4 px-4">
+                            <i class="fa-solid fa-triangle-exclamation text-primary fs-5"></i>
+                            <div>
+                                <h5 class="mb-1 heading_primary">Important Notice</h5>
+                                <p class="m-0 text-light-emphasis">These terms apply to all users, visitors, and others who access or use our services.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Term 4 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">4. Prohibited Activities</h2>
+                        <p class="text-light-emphasis">You may not access or use the Service for any purpose other than that for which we make it available.</p>
+                        <ul class="list-unstyled text-light-emphasis mt-5 hstack justify-content-md-around flex-wrap">
+                            <div>
+                                <li class="mb-5"><i class="fa-regular fa-circle-xmark text-danger me-3"></i>Systematic retrieval of data or content</li>
+                                <li class="mb-5"><i class="fa-regular fa-circle-xmark text-danger me-3"></i>Publishing malicious content</li>
+                            </div>
+                            <div>
+                                <li class="mb-5"><i class="fa-regular fa-circle-xmark text-danger me-3"></i>Engaging in unauthorized framing</li>
+                                <li class="mb-5"><i class="fa-regular fa-circle-xmark text-danger me-3"></i>Attempting to gain unauthorized access</li>
+                            </div>
+                        </ul>
+                    </div>
+                    <!-- Term 5 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">5. Disclaimers</h2>
+                        <p class="text-light-emphasis">Your use of our service is at your sole risk. The service is provided "AS IS" and "AS AVAILABLE" without warranties of any kind, whether express or implied.</p>
+                        <div class="ps-4 mt-5">
+                            <p class="fw-medium text-light-emphasis mb-2">We do not guarantee that:</p>
+                            <ul class="small text-light-emphasis">
+                                <li class="mb-2">The service will meet your requirements</li>
+                                <li class="mb-2">The service will be uninterrupted or error-free</li>
+                                <li class="mb-2">Results from using the service will be accurate</li>
+                                <li class="mb-2">Any errors will be corrected</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Term 6 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">6. Limitation of Liability</h2>
+                        <p class="text-light-emphasis">In no event shall we be liable for any indirect, punitive, incidental, special, consequential, or exemplary damages arising out of or in connection with your use of the service.</p>
+                    </div>
+                    <!-- Term 7 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">7. Indemnification</h2>
+                        <p class="text-light-emphasis">You agree to defend, indemnify, and hold us harmless from and against any claims, liabilities, damages, losses, and expenses arising out of your use of the service.</p>
+                    </div>
+                    <!-- Term 8 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">8. Termination</h2>
+                        <p class="text-light-emphasis">We may terminate or suspend your account immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.</p>
+                    </div>
+                    <!-- Term 9 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">9. Governing Law</h2>
+                        <p class="text-light-emphasis">These Terms shall be governed by and construed in accordance with the laws of [Your Country], without regard to its conflict of law provisions.</p>
+                    </div>
+                    <!-- Term 10 -->
+                    <div class="mb-5">
+                        <h2 class="fw-normal mb-4 heading_primary">10. Changes to Terms</h2>
+                        <p class="text-light-emphasis">We reserve the right to modify or replace these Terms at any time. We will provide notice of any changes by posting the new Terms on this page.</p>
+                        <div class="hstack gap-3 bg-primary bg-opacity-10 rounded-3 py-4 px-4">
+                            <i class="fa-regular fa-bell text-primary fs-4"></i>
+                            <p class="m-0 text-light-emphasis">By continuing to access or use our service after those revisions become effective, you agree to be bound by the revised terms.</p>
+                        </div>
+                    </div>
+
+                    <div class="hstack gap-4 bg-primary bg-opacity-10 p-4 rounded-5">
+                        <div class="bg-primary text-light rounded-4 fs-2 p-2 icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3 class="fw-normal heading_primary">Questions About Terms?</h3>
+                            <p class="text-light-emphasis mb-4">If you have any questions about these Terms, please contact us.</p>
+                            <a href="#" class="btn btn-primary rounded-pill py-2 px-3">Contact Support</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+    <footer class="border-top border-2">
+        <div class="cold-md-8 col-10 mx-auto pt-5 pb-3">
+            <div class="row flex-wrap">
+                <div class="col-sm-5 col-12 flex-shrink-0">
+                    <h2 class="mb-5 heading_primary">Medicine</h2>
+
+                    <p class="m-0 small">A108 Adam Street</p>
+                    <p class="small">New York, NY 535022</p>
+                    <p class="m-0 small"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+                    <p class="small"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                    <div class="hstack gap-2 mt-4">
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-dark rounded-circle icon"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <div class="col ms-auto d-flex gap-5 justify-content-end flex-lg-row flex-column text-lg-start text-end">
+                    <div>
+                        <h5 class="mb-4 heading_primary">Useful Links</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="../index.html" class="text-decoration-none">Home</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">About Us</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Services</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Terms of Service</a></li>
+                            <li class="mb-2"><a href="" class="text-decoration-none">Policy</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 heading_primary">Hic solutasetp</h5>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Molestiae accusamus iure</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Excepturi dignissimos</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Suscipit distinctio</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Dilecta</a></li>
+                            <li class="mb-2"><a href="#" class="text-decoration-none">Sit quas consectetur</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center py-3 copyright">
+            Powered By <a href="https://getbootstrap.com" target="_blank" class="link-dark fw-medium">Bootstrap</a>
+        </div>
+    </footer>
+</body>
+</html>
